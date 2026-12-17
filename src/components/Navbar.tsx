@@ -54,8 +54,8 @@ const Users = ({ className = 'w-4 h-4' }: { className?: string }) => (
   </svg>
 );
 
-const COMPANY_PHONE = '+91 91759 74749';
-const COMPANY_PHONE_TEL = 'tel:+919175974749';
+const COMPANY_PHONE = '+91 772000 7392';
+const COMPANY_PHONE_TEL = 'tel:+917720007392';
 
 interface NavbarProps {
   activePage?: ActivePage;
@@ -430,7 +430,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
         <div className="h-20 flex items-center justify-center">
           <a
-            href="https://instagram.com"
+            href="https://www.instagram.com/thebbconstro?fqnt=MTFxZW92czNmMjlzdg=="
             target="_blank"
             rel="noreferrer"
             className={`${railTextClass} transition-colors duration-300 text-[11px] font-bold tracking-[0.22em] uppercase whitespace-nowrap rotate-90 origin-center`}

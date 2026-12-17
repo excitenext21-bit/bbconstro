@@ -42,7 +42,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onLearnMore, onBookA
               All-inclusive HVAC engineering services to facilitate the easy, precise, and energy-efficient climate control of your properties
             </h3>
             <p className="mt-4 text-xs sm:text-sm text-slate-400 max-w-2xl leading-relaxed">
-              Founded by Mr. Pravin Bakshi (ex-Daikin & Voltas), B&B Constro unites deep engineering calculations with certified on-ground execution for Pune's corporate towers, hospitals, and residences.
+              Founded by Mr. Pravin Bakshi (ex-Daikin), B&B Constro unites deep engineering calculations with certified on-ground execution for Pune's corporate towers, hospitals, and residences.
             </p>
 
             {/* Know More on right side below paragraph */}

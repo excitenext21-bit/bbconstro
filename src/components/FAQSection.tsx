@@ -33,7 +33,7 @@ const FAQS_DATA: FAQItem[] = [
   {
     category: 'Multi-Brand Service',
     question: 'Do you service and maintain HVAC installations executed by other contractors or OEMs?',
-    answer: 'Yes. Our team of 75+ full-time certified technicians and Daikin/Voltas alumnus leadership regularly service, overhaul, retrofit, and audit existing installations from Daikin, Voltas, Blue Star, Carrier, Mitsubishi Electric, and Trane, regardless of the original installing vendor.'
+    answer: 'Yes. Our team of 75+ full-time certified technicians and Daikin alumnus leadership regularly service, overhaul, retrofit, and audit existing installations from Daikin, Blue Star, Carrier, Mitsubishi Electric, and Trane, regardless of the original installing vendor.'
   },
   {
     category: 'Energy & Audits',

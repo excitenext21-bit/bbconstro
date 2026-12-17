@@ -71,7 +71,7 @@
       "displayName": "24/7 Dispatch Hotline & Consultation Booking",
       "type": "application/agent-card+json",
       "url": "https://bbconstro.com/contact",
-      "description": "Direct portal and 24/7 hotline (+91 91759 74749 / +91 772000 7392) for emergency breakdown bookings and technical consultation.",
+      "description": "Direct portal and 24/7 hotline (+91 772000 7392) for emergency breakdown bookings and technical consultation.",
       "tags": ["contact", "booking", "hotline", "emergency-callout"],
       "capabilities": ["instant-booking", "dispatch-coordination", "technical-consultation"],
       "representativeQueries": [

@@ -34,7 +34,7 @@ export const LeadershipSection: React.FC = () => {
 
             {/* Bio Paragraph 1 */}
             <p className="text-slate-300 text-sm sm:text-base lg:text-[15.5px] leading-relaxed mb-5 text-justify sm:text-left font-light">
-              With 17 years of HVAC expertise and a background in Production Engineering, Pravin began his career with industry giants like Hitachi, Onida, Voltas, and Daikin. After a successful corporate tenure, he founded Ambience Engineers in 2013.
+              With 17 years of HVAC expertise and a background in Production Engineering, Pravin began his career with industry giants like Hitachi, Onida, and Daikin. After a successful corporate tenure, he founded Ambience Engineers in 2013.
             </p>
 
             {/* Bio Paragraph 2 */}
@@ -68,7 +68,7 @@ export const LeadershipSection: React.FC = () => {
             <img
               src="/director-pravin-bakshi.jpg"
               alt="Pravin Bakshi — Founder & Director, B&B Constro Pvt. Ltd."
-              className="relative z-10 w-full max-w-[400px] lg:max-w-[420px] rounded-2xl object-cover object-top shadow-2xl ring-1 ring-white/10"
+              className="relative z-10 w-full max-w-[400px] lg:max-w-[420px] rounded-2xl object-cover object-bottom shadow-2xl ring-1 ring-white/10"
               style={{ aspectRatio: '3/4' }}
             />
 

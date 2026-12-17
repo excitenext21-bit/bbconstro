@@ -42,7 +42,7 @@ export const Footer: React.FC<FooterProps> = () => {
               Address
             </h4>
             <div className="text-[13px] text-slate-300 leading-relaxed font-normal" style={{ fontSize: '13px' }}>
-              <p style={{ fontSize: '13px' }}>Gala no 2, Behind Ramdev Baba Garage, VIIT Sq., Upper Indira Nagar, Kondhwa Budruk, Pune - 411037</p>
+              <p style={{ fontSize: '13px' }}>VIIT Hostel Chowk, Lane No.2 Behind Ramdev Baba Garage, Opposite Ashirwad Niwas, Bibewadi Kondwa Pune 411037</p>
             </div>
           </div>
 
@@ -84,7 +84,7 @@ export const Footer: React.FC<FooterProps> = () => {
                 Facebook
               </a>
               <a
-                href="https://instagram.com"
+                href="https://www.instagram.com/thebbconstro?fqnt=MTFxZW92czNmMjlzdg=="
                 target="_blank"
                 rel="noreferrer"
                 className="min-h-[48px] py-2 inline-flex items-center text-slate-300 hover:text-white underline underline-offset-4 decoration-1 decoration-slate-400 hover:decoration-white transition-colors"

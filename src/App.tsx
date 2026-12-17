@@ -289,7 +289,7 @@ export default function App() {
                 <div className="w-full">
                   <InnerPageHero
                     title="Everything You Need to Know"
-                    description="Learn about our 60-minute emergency response SLA, Lokring braze-free piping safety, Daikin/Voltas OEM spare supplies, and AMC service schedules."
+                    description="Learn about our 60-minute emergency response SLA, Lokring braze-free piping safety, Daikin OEM spare supplies, and AMC service schedules."
                     imageSrc="/assets/faqs-banner.jpg"
                     imageAlt="B&B Constro Architectural HVAC Blueprints & Technical Consultation"
                     imageClassName="w-full h-full object-cover object-right opacity-60 brightness-100 contrast-105 transition-all duration-700"

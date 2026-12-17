@@ -95,8 +95,8 @@ export const ContactView: React.FC<ContactViewProps> = () => {
                       Pune Office
                     </span>
                     <p className="text-[13px] text-[#00153f] leading-relaxed font-normal" style={{ fontSize: '13px' }}>
-                      <span className="block">Gala no 2, Behind Ramdev Baba Garage, VIIT Sq.,</span>
-                      <span className="block">Upper Indira Nagar, Kondhwa Budruk, Pune - 411037</span>
+                      <span className="block">VIIT Hostel Chowk, Lane No.2 Behind Ramdev Baba Garage,</span>
+                      <span className="block">Opposite Ashirwad Niwas, Bibewadi Kondwa Pune 411037</span>
                     </p>
                   </div>
                 </div>

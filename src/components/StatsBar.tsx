@@ -107,11 +107,11 @@ export const StatsBar: React.FC = () => {
     <section
       ref={sectionRef}
       data-theme="light"
-      className="relative z-10 bg-[#dce3ea] py-10 sm:py-12 px-4 sm:px-6 lg:px-12 text-[#0f172a]"
+      className="relative z-10 bg-[#dce3ea] py-10 sm:py-12 px-6 sm:px-10 lg:px-20 xl:px-24 text-[#0f172a]"
     >
-      <div className="max-w-7xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 text-center sm:text-left">
+      <div className="max-w-7xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 text-center">
         {stats.map((stat, idx) => (
-          <div key={idx} className="flex flex-col items-center sm:items-start group">
+          <div key={idx} className="flex flex-col items-center group">
             <span className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0f172a] group-hover:text-[#c05e32] font-['Outfit'] tracking-tight transition-colors duration-300">
               <CountUp
                 end={stat.target}

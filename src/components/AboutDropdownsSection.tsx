@@ -116,7 +116,7 @@ export const AboutDropdownsSection: React.FC = () => {
                       <span>17+ Years Proven Heritage</span>
                     </div>
                     <p className="text-xs text-slate-300 leading-relaxed">
-                      Founded by ex-Daikin and ex-Voltas veterans with deep thermodynamic design capabilities, serving Maharashtra&apos;s leading infrastructure.
+                      Founded by ex-Daikin veterans with deep thermodynamic design capabilities, serving Maharashtra&apos;s leading infrastructure.
                     </p>
                   </div>
 
@@ -149,7 +149,7 @@ export const AboutDropdownsSection: React.FC = () => {
                       <span>Tier-1 Authorized Partner</span>
                     </div>
                     <p className="text-xs text-slate-300 leading-relaxed">
-                      Authorized sales, installation, and warranty channel partner for Daikin, Blue Star, Voltas, and Mitsubishi Electric systems.
+                      Authorized sales, installation, and warranty channel partner for Daikin, Blue Star, and Mitsubishi Electric systems.
                     </p>
                   </div>
 
@@ -242,7 +242,7 @@ export const AboutDropdownsSection: React.FC = () => {
                         Mr. Pravin Bakshi
                       </h4>
                       <p className="text-xs sm:text-sm text-slate-300 font-medium mt-0.5">
-                        Founder & Managing Director | 25+ Years Industry Experience (Ex-Daikin & Ex-Voltas)
+                        Founder & Managing Director | 25+ Years Industry Experience (Ex-Daikin)
                       </p>
                     </div>
                     <div className="self-start md:self-auto px-3.5 py-1.5 rounded-full bg-[#f7985f]/15 border border-[#f7985f]/30 text-[#f7985f] text-xs font-semibold">
@@ -264,7 +264,7 @@ export const AboutDropdownsSection: React.FC = () => {
                       Senior HVAC Project Lead
                     </p>
                     <p className="text-xs text-slate-400 mt-2 leading-relaxed">
-                      14+ Years (Ex-Voltas). Specialist in large-tonnage water-cooled chillers and commercial VRV/VRF duct layout architectures.
+                      14+ Years Experience. Specialist in large-tonnage water-cooled chillers and commercial VRV/VRF duct layout architectures.
                     </p>
                   </div>
 

@@ -11,7 +11,7 @@ export const TeamMembersSection: React.FC<TeamMembersSectionProps> = ({ onContac
     {
       name: 'Rajesh Sharma',
       role: 'Senior HVAC Project Lead',
-      experience: '14+ Years (Ex-Voltas)',
+      experience: '14+ Years Experience',
       phone: '+91 772000 7392',
       image: '/assets/team-specialist-1.jpg'
     },

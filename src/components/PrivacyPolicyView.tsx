@@ -119,7 +119,7 @@ export const PrivacyPolicyView: React.FC<PrivacyPolicyProps> = ({ onBack }) => {
 
           <section className="pt-6 border-t border-slate-800 text-xs text-slate-400">
             <h3 className="font-bold text-white mb-1">Corporate Grievance & Compliance Officer</h3>
-            <p>B&B Constro Private Limited, Gala no 2, Behind Ramdev Baba Garage, VIIT Sq, Kondhwa Budruk, Pune - 411037.</p>
+            <p>B&B Constro Private Limited, VIIT Hostel Chowk, Lane No.2 Behind Ramdev Baba Garage, Opposite Ashirwad Niwas, Bibewadi Kondwa Pune 411037.</p>
             <p className="mt-1">
               Email: <a href="mailto:services@bnbconstro.com" className="text-[#f7985f] underline">services@bnbconstro.com</a> | Phone: {STATUTORY_DATA.phone}
             </p>

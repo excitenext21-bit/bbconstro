@@ -170,7 +170,7 @@ export const WhyChooseUsView: React.FC<WhyChooseUsViewProps> = ({
                 <p className="text-2xl sm:text-3xl font-extrabold text-[#00153f] font-['Outfit'] tracking-tight">
                   <CountUp end={1} prefix="Tier-" isVisible={statsVisible} duration={1500} />
                 </p>
-                <p className="text-xs sm:text-[13px] text-slate-600 font-['Outfit'] font-medium">Daikin &amp; Voltas Certified</p>
+                <p className="text-xs sm:text-[13px] text-slate-600 font-['Outfit'] font-medium">Daikin Certified</p>
               </div>
             </div>
 

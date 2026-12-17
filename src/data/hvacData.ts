@@ -5,7 +5,7 @@ export const STATUTORY_DATA: StatutoryInfo = {
   director: 'Mr. Pravin Bakshi',
   natureOfBusiness: 'HVAC Sales, Engineering, Service & Maintenance',
   registeredAddress: 'Flat No. 203, Wing A, Venkateshpuram, NIBM Lane No. 11, Kondhwa, Pune - 411048',
-  officeAddress: 'Gala no 2, Behind Ramdev Baba Garage, VIIT Sq, Upper Indira Nagar, Kondhwa Budruk, Pune - 411037',
+  officeAddress: 'VIIT Hostel Chowk, Lane No.2 Behind Ramdev Baba Garage, Opposite Ashirwad Niwas, Bibewadi Kondwa Pune 411037',
   teamSize: '75+ Full-Time Employees',
   pan: 'AIRPB8206C',
   gstin: '27AIRPB8206C1ZG',
@@ -382,6 +382,6 @@ export const DIRECTOR_INFO = {
   title: 'Founder & Managing Director',
   experience: '17+ Years of HVAC Mastery',
   education: 'Bachelor in Production Engineering',
-  background: 'Began career with industry giants like Hitachi, Onida, Voltas, and Daikin. After an illustrious corporate tenure managing national chillers and VRF rollouts, he founded Ambience Engineers in 2013 and subsequently established B&B Constro Pvt. Ltd. in 2024 to deliver cutting-edge climate solutions across India’s most complex architectures.',
+  background: 'Began career with industry giants like Hitachi, Onida, and Daikin. After an illustrious corporate tenure managing national chillers and VRF rollouts, he founded Ambience Engineers in 2013 and subsequently established B&B Constro Pvt. Ltd. in 2024 to deliver cutting-edge climate solutions across India’s most complex architectures.',
   passion: 'Known for hands-on thermodynamic engineering and strategic problem-solving. Outside of engineering, an avid cricket enthusiast.'
 };

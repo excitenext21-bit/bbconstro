@@ -76,7 +76,7 @@ export const TermsView: React.FC<TermsViewProps> = ({ onBack }) => {
               3. AMC Terms & Service Protocols
             </h2>
             <p>
-              All Annual Maintenance Contracts follow our standardized 3-visit schedule per year (2 scheduled dry services and 1 deep chemical wet service), unless custom SLA frequency is contracted in writing. Spares and compressor replacements under Comprehensive AMC are guaranteed genuine OEM parts (Daikin, Voltas, Blue Star, Carrier, Hitachi).
+              All Annual Maintenance Contracts follow our standardized 3-visit schedule per year (2 scheduled dry services and 1 deep chemical wet service), unless custom SLA frequency is contracted in writing. Spares and compressor replacements under Comprehensive AMC are guaranteed genuine OEM parts (Daikin, Blue Star, Carrier, Hitachi).
             </p>
           </section>
 

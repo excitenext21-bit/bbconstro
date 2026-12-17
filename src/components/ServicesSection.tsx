@@ -48,12 +48,12 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
         'Simultaneous heating & cooling heat recovery architecture',
         'Extended refrigerant piping up to 1,000m total network length',
         'Intelligent Building Management System (BMS) integration via BACnet',
-        'Daikin & Voltas Tier-1 certified turnkey deployment standards'
+        'Daikin Tier-1 certified turnkey deployment standards'
       ],
       icon: Wind,
       animClass: 'animate-hvac-wind',
       image: '/assets/vrv-vrf-central-systems.jpg',
-      equipmentTag: 'Daikin & Voltas VRV/VRF',
+      equipmentTag: 'Daikin VRV/VRF',
       equipmentSubtitle: 'Modular Inverter Condensing Units • Up to 1,000m Refrigerant Piping'
     },
     {
@@ -160,7 +160,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
         'Simultaneous heating & cooling heat recovery architecture',
         'Extended refrigerant piping up to 1,000m total network length',
         'Intelligent Building Management System (BMS) integration via BACnet',
-        'Daikin & Voltas Tier-1 certified turnkey deployment standards'
+        'Daikin Tier-1 certified turnkey deployment standards'
       ],
       icon: Wind,
       animClass: 'animate-hvac-wind',

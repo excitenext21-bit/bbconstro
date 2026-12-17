@@ -72,7 +72,7 @@ export const BookingSystem: React.FC<BookingSystemProps> = ({
   };
 
   const systemTypes = [
-    'VRV / VRF System (Daikin, BlueStar, Voltas)',
+    'VRV / VRF System (Daikin, BlueStar, Mitsubishi)',
     'Air-Cooled or Water-Cooled Chiller',
     'Concealed Ductable AC',
     'Ceiling Cassette Unit',

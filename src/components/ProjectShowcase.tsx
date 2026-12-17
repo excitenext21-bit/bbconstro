@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { ArrowUpRight } from 'lucide-react';
 import { LongTailArrowRight } from './LongTailArrow';
 
 interface ProjectShowcaseProps {
@@ -6,8 +7,9 @@ interface ProjectShowcaseProps {
   onSelectCaseStudy?: (idx: number) => void;
 }
 
-export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({ onSelectCaseStudy }) => {
+export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({ onOpenBooking, onSelectCaseStudy }) => {
   const [activeSlide, setActiveSlide] = useState(0);
+  const [activeFilter, setActiveFilter] = useState<string>('All');
 
   const handleIndicatorClick = (idx: number) => {
     setActiveSlide(idx);
@@ -45,7 +47,25 @@ export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({ onSelectCaseSt
     }
   ];
 
+  const notableProjects = [
+    { name: 'Catensys', category: 'Commercial', logo: '/projects/catensys.png' },
+    { name: 'Alfa Laval', category: 'Industrial', logo: '/projects/alfa-laval.png' },
+    { name: 'D Y Patil Hospital', category: 'Healthcare', logo: '/projects/dy-patil-hospital.png' },
+    { name: 'D Y Patil Akurdi', category: 'Education', logo: '/projects/dy-patil-akurdi.jpg' },
+    { name: 'MIT WPU', category: 'Education', logo: '/projects/mit-wpu.jpg' },
+    { name: 'MIT ADT', category: 'Education', logo: '/projects/mit-adt.jpg' },
+    { name: 'Dhone Mobility', category: 'Commercial', logo: '/projects/dhone-mobility.png' },
+    { name: 'Gold Gym', category: 'Fitness', logo: '/projects/gold-gym.png' },
+  ];
+
+  const categories = ['All', 'Commercial', 'Industrial', 'Healthcare', 'Education', 'Fitness'];
+  const filteredProjects =
+    activeFilter === 'All'
+      ? notableProjects
+      : notableProjects.filter((p) => p.category === activeFilter);
+
   return (
+    <>
     <section data-theme="light" className="relative py-20 lg:py-28 bg-[#dce3ea] overflow-hidden text-[#0f172a] border-t border-b border-slate-300">
       
       {/* Background Watermark Typography */}
@@ -122,5 +142,85 @@ export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({ onSelectCaseSt
       </div>
 
     </section>
+
+    {/* Ultra-Modern Minimal Editorial Index: Key Installations (Pure White Background, Real Logos, No Box Style) */}
+    <section data-theme="light" className="relative py-20 lg:py-24 bg-white overflow-hidden text-[#0f172a] border-b border-slate-200">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 z-10">
+        {/* Minimal Header + Hairline Text Filter */}
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span className="text-[11px] font-bold uppercase tracking-[0.24em] text-[#c05e32] font-['Outfit'] block mb-2">
+              Key Installations
+            </span>
+            <h3 className="text-3xl sm:text-4xl font-extrabold text-[#00153f] font-['Outfit'] tracking-tight leading-tight">
+              Landmark Projects Across Pune
+            </h3>
+          </div>
+
+          {/* Minimal Underline Filter Links (No Boxes) */}
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+            {categories.map((cat) => {
+              const isActive = activeFilter === cat;
+              return (
+                <button
+                  key={cat}
+                  type="button"
+                  onClick={() => setActiveFilter(cat)}
+                  className={`relative pb-1.5 text-xs uppercase tracking-[0.16em] font-['Outfit'] font-bold transition-colors duration-200 cursor-pointer ${
+                    isActive
+                      ? 'text-[#00153f]'
+                      : 'text-slate-500 hover:text-[#00153f]'
+                  }`}
+                >
+                  {cat}
+                  <span
+                    className={`absolute left-0 right-0 bottom-0 h-[2px] bg-[#c05e32] transition-transform duration-300 origin-left ${
+                      isActive ? 'scale-x-100' : 'scale-x-0'
+                    }`}
+                  />
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* 2-Column Editorial Hairline List with Real Company Logos */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-14 lg:gap-x-20 border-t border-slate-200">
+          {filteredProjects.map((project) => (
+            <div
+              key={project.name}
+              onClick={() => onOpenBooking && onOpenBooking()}
+              className="group relative flex items-center justify-between gap-4 py-5 sm:py-6 border-b border-slate-200 cursor-pointer transition-colors duration-300"
+            >
+              {/* Sweeping Copper Hairline on Hover */}
+              <span
+                className="absolute left-0 right-0 bottom-0 h-[1.5px] bg-[#c05e32] scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"
+                aria-hidden="true"
+              />
+
+              <div className="flex items-center gap-4 sm:gap-5 min-w-0">
+                <img
+                  src={project.logo}
+                  alt={`${project.name} logo`}
+                  loading="lazy"
+                  className="w-10 h-10 sm:w-11 sm:h-11 object-contain rounded-lg shrink-0 transition-transform duration-300 group-hover:scale-105"
+                />
+                <h4 className="text-xl sm:text-2xl lg:text-[26px] font-extrabold text-[#00153f] group-hover:text-[#c05e32] group-hover:translate-x-1.5 transition-all duration-300 font-['Outfit'] tracking-tight truncate">
+                  {project.name}
+                </h4>
+              </div>
+
+              <div className="flex items-center gap-3 sm:gap-4 shrink-0">
+                <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500 group-hover:text-[#00153f] font-['Outfit'] transition-colors">
+                  {project.category}
+                </span>
+                <ArrowUpRight className="w-4 h-4 text-slate-400 group-hover:text-[#c05e32] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+    </>
   );
 };
