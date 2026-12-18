@@ -416,7 +416,7 @@ export const Navbar: React.FC<NavbarProps> = ({
       >
         <div className="h-20 flex items-center justify-center">
           <a
-            href="https://linkedin.com"
+            href="https://www.linkedin.com/in/bnb-constro-pvt-ltd-undefined-464367457"
             target="_blank"
             rel="noreferrer"
             className={`${railTextClass} transition-colors duration-300 text-[11px] font-bold tracking-[0.22em] uppercase whitespace-nowrap rotate-90 origin-center`}
@@ -430,7 +430,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
         <div className="h-20 flex items-center justify-center">
           <a
-            href="https://www.instagram.com/thebbconstro?fqnt=MTFxZW92czNmMjlzdg=="
+            href="https://www.instagram.com/thebnbconstro/"
             target="_blank"
             rel="noreferrer"
             className={`${railTextClass} transition-colors duration-300 text-[11px] font-bold tracking-[0.22em] uppercase whitespace-nowrap rotate-90 origin-center`}

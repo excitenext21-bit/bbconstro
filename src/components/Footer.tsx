@@ -84,7 +84,7 @@ export const Footer: React.FC<FooterProps> = () => {
                 Facebook
               </a>
               <a
-                href="https://www.instagram.com/thebbconstro?fqnt=MTFxZW92czNmMjlzdg=="
+                href="https://www.instagram.com/thebnbconstro/"
                 target="_blank"
                 rel="noreferrer"
                 className="min-h-[48px] py-2 inline-flex items-center text-slate-300 hover:text-white underline underline-offset-4 decoration-1 decoration-slate-400 hover:decoration-white transition-colors"
@@ -92,7 +92,7 @@ export const Footer: React.FC<FooterProps> = () => {
                 Instagram
               </a>
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/bnb-constro-pvt-ltd-undefined-464367457"
                 target="_blank"
                 rel="noreferrer"
                 className="min-h-[48px] py-2 inline-flex items-center text-slate-300 hover:text-white underline underline-offset-4 decoration-1 decoration-slate-400 hover:decoration-white transition-colors"
