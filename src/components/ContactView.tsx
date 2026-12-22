@@ -3,6 +3,7 @@ import { InnerPageHero } from './InnerPageHero';
 import { Phone, Mail, MapPin, CheckCircle2 } from 'lucide-react';
 import { LongTailArrowRight } from './LongTailArrow';
 import { STATUTORY_DATA } from '../data/hvacData';
+import { sendFormEmail } from '../utils/sendFormEmail';
 
 interface ContactViewProps {
   onOpenBooking?: (type?: 'emergency' | 'repair' | 'amc') => void;
@@ -18,10 +19,39 @@ export const ContactView: React.FC<ContactViewProps> = () => {
   });
 
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setError(null);
+    setSubmitting(true);
+
+    try {
+      const fullName = `${formData.firstName} ${formData.lastName}`.trim();
+      await sendFormEmail({
+        subject: `New Website Contact Inquiry — ${fullName}`,
+        replyTo: formData.email,
+        fields: {
+          'Full Name': fullName,
+          'Email': formData.email,
+          'Phone Number': formData.phone || 'Not provided',
+          'Message': formData.message,
+        },
+      });
+      setSubmitted(true);
+      setFormData({
+        firstName: '',
+        lastName: '',
+        email: '',
+        phone: '',
+        message: ''
+      });
+    } catch {
+      setError('Unable to send your message right now. Please try again or email sales@bnbconstro.com directly.');
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -212,13 +242,20 @@ export const ContactView: React.FC<ContactViewProps> = () => {
                       />
                     </div>
 
+                    {error && (
+                      <p className="text-xs sm:text-sm font-medium text-red-700 bg-red-50 border border-red-200 rounded-md px-4 py-2.5">
+                        {error}
+                      </p>
+                    )}
+
                     {/* Row 5: Submit Button matching other page pattern (rounded-[3px], border, font-[300], LongTailArrowRight) */}
                     <div className="pt-2">
                       <button
                         type="submit"
-                        className="px-7 py-3 rounded-[3px] bg-transparent border border-[#00153f] text-[#00153f] hover:bg-[#00153f] hover:text-white font-[300] text-xs sm:text-sm uppercase tracking-wider flex items-center gap-2.5 shadow-sm transition-all active:scale-95 cursor-pointer"
+                        disabled={submitting}
+                        className="px-7 py-3 rounded-[3px] bg-transparent border border-[#00153f] text-[#00153f] hover:bg-[#00153f] hover:text-white disabled:opacity-60 disabled:cursor-not-allowed font-[300] text-xs sm:text-sm uppercase tracking-wider flex items-center gap-2.5 shadow-sm transition-all active:scale-95 cursor-pointer"
                       >
-                        <span>Submit</span>
+                        <span>{submitting ? 'Sending...' : 'Submit'}</span>
                         <LongTailArrowRight className="w-6 h-3 stroke-[1]" strokeWidth={1} />
                       </button>
                     </div>

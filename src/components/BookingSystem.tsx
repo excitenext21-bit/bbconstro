@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { ShieldAlert, Clock, Wrench, CheckCircle2, Phone, MessageSquare, AlertCircle, X, Building, ArrowRight } from 'lucide-react';
 import { PUNE_AREAS, STATUTORY_DATA } from '../data/hvacData';
 import { BookingFormData } from '../types';
+import { sendFormEmail } from '../utils/sendFormEmail';
 
 interface BookingSystemProps {
   initialServiceCategory?: 'emergency' | 'repair' | 'amc' | 'new_install' | 'consultancy';
@@ -41,7 +42,7 @@ export const BookingSystem: React.FC<BookingSystemProps> = ({
 
   const isEmergency = formData.serviceCategory === 'emergency' || formData.urgency === 'immediate';
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError(null);
 
@@ -52,18 +53,42 @@ export const BookingSystem: React.FC<BookingSystemProps> = ({
 
     setLoading(true);
 
-    setTimeout(() => {
-      const randomNum = Math.floor(1000 + Math.random() * 9000);
-      const prefix = isEmergency ? 'EMERG-PUNE' : 'BBC-HVAC';
-      const refId = `${prefix}-${randomNum}`;
+    const randomNum = Math.floor(1000 + Math.random() * 9000);
+    const prefix = isEmergency ? 'EMERG-PUNE' : 'BBC-HVAC';
+    const refId = `${prefix}-${randomNum}`;
+
+    try {
+      await sendFormEmail({
+        subject: `[${refId}] New HVAC ${formData.serviceCategory.toUpperCase()} Request — ${formData.clientName}`,
+        replyTo: formData.email,
+        fields: {
+          'Reference ID': refId,
+          'Service Category': formData.serviceCategory,
+          'Urgency': formData.urgency,
+          'Client Name': formData.clientName,
+          'Company / Organization': formData.companyName || 'N/A',
+          'Phone': formData.phone,
+          'Email': formData.email || 'Not provided',
+          'System Type': formData.systemType,
+          'Estimated Tonnage': formData.estimatedTonnage || 'N/A',
+          'Pune Area / Zone': formData.puneArea,
+          'Site Address': formData.address || 'Not provided',
+          'Preferred Date': formData.preferredDate,
+          'Preferred Time Slot': formData.preferredTimeSlot,
+          'Project / Issue Description': formData.description || 'Not provided',
+        },
+      });
 
       setSubmittedBooking({
         referenceId: refId,
         submittedAt: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
         details: { ...formData, bookingId: refId }
       });
+    } catch {
+      setError('Could not send your request right now. Please try again or call +91 772000 7392 directly.');
+    } finally {
       setLoading(false);
-    }, 500);
+    }
   };
 
   const handleReset = () => {
