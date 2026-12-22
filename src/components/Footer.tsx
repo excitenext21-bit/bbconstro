@@ -76,7 +76,7 @@ export const Footer: React.FC<FooterProps> = () => {
             </h4>
             <div className="flex flex-row flex-wrap sm:flex-col items-center sm:items-start gap-x-6 gap-y-1 sm:gap-x-0 text-xs sm:text-[13px] font-normal">
               <a
-                href="https://facebook.com"
+                href="https://www.facebook.com/share/1ETbA316eg/?mibextid=wwXIfr"
                 target="_blank"
                 rel="noreferrer"
                 className="min-h-[48px] py-2 inline-flex items-center text-slate-300 hover:text-white underline underline-offset-4 decoration-1 decoration-slate-400 hover:decoration-white transition-colors"

@@ -444,7 +444,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
         <div className="h-16 flex items-center justify-center">
           <a
-            href="https://facebook.com"
+            href="https://www.facebook.com/share/1ETbA316eg/?mibextid=wwXIfr"
             target="_blank"
             rel="noreferrer"
             className={`${railTextClass} transition-colors duration-300 text-[11px] font-bold tracking-[0.22em] uppercase whitespace-nowrap rotate-90 origin-center`}
