@@ -19,6 +19,7 @@ import { ClientMarquee } from './components/ClientMarquee';
 import { CaseStudiesSection } from './components/CaseStudiesSection';
 import { FAQSection } from './components/FAQSection';
 import { Footer } from './components/Footer';
+import { RouteSEO } from './components/RouteSEO';
 import { ServiceItem } from './types';
 
 // Code-split non-critical routes and modals to prevent chaining critical dependencies on initial page load
@@ -95,6 +96,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#00153f] text-[#c0c0eb] flex flex-col font-sans selection:bg-[#f7985f] selection:text-slate-950">
+      <RouteSEO />
       <ScrollToTop />
 
       {/* Sticky Header with Realar Styling & Emergency Dispatch Hotline */}

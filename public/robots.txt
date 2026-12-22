@@ -3,5 +3,5 @@ User-agent: *
 Allow: /
 
 # Host & Sitemap
-Host: https://bbconstro.com
-Sitemap: https://bbconstro.com/sitemap.xml
+Host: https://bnbconstro.com
+Sitemap: https://bnbconstro.com/sitemap.xml
